@@ -1,0 +1,52 @@
+@font-face {
+  font-family: "BS";
+  src: url("../Fonts/DS-DIGI.TTF") format("truetype");
+}
+body {
+  box-sizing: border-box;
+  font-family: "BS", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+}
+body .lap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 120px;
+}
+body .watch {
+  font-size: 17rem;
+  width: 80%;
+  text-align: center;
+  margin-bottom: 30px;
+  background-color: black;
+  color: limegreen;
+}
+body .btn-container {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+}
+body .btn-container .btn {
+  font-family: "BS", sans-serif;
+  padding: 10px 20px;
+  font-size: 2rem;
+  font-weight: bold;
+}
+body .btn-container .btn:hover {
+  background-color: black;
+  color: limegreen;
+  border: transparent;
+}
+body .lap {
+  font-size: 2rem;
+}
+
+/*# sourceMappingURL=main.css.map */

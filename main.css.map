@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["Sass/main.scss","Sass/_variables.scss"],"names":[],"mappings":"AAEA;EACI;EACA;;AAKJ;EACI;EACA;ECVA;EACA;EACA;EACA,gBAJc;EDad;;AACA;ECbA;EACA;EACA;EACA,gBDWiC;EAC7B;;AAEJ;EACI;EACA;EACA;EACA;ECdJ;EACA;;ADgBA;EACI;ECzBJ;EACA;EACA;EACA,gBDuBiC;EAC7B;;AACH;EACE;EACA;EACA,WCnBO;EDoBP;;AACA;EC1BH;EACA;ED2BI;;AAIJ;EACG,WC5BO","file":"main.css"}

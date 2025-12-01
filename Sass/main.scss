@@ -1,0 +1,21 @@
+@use 'variables';
+
+@font-face {
+    font-family: 'BS';
+    src: url('../Fonts/DS-DIGI.TTF') format('truetype');
+}
+
+body {
+    box-sizing: border-box;
+    font-family: 'BS', sans-serif;
+    @include variables.flex;
+    height: 100vh;
+    .watch {
+        font-size: 17rem;
+        width: 80%;
+        text-align: center;
+        margin-bottom: 30px;
+        @include variables.btnStyling;
+    }
+}
+

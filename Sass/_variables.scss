@@ -1,0 +1,11 @@
+@mixin flex($dir: column) {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: $dir;
+}
+
+@mixin btnStyling() {
+    background-color: black;
+    color: limegreen;
+}
